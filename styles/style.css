@@ -74,7 +74,6 @@ ol {
 .result {
   display: flex;
   flex-direction: column;
-  gap: 16px;
   width: 711px;
   margin-top: 78px;
 }
@@ -82,6 +81,7 @@ ol {
 .result__video-container {
   width: 711px;
   height: 386px;
+  margin-bottom: 16px;
 }
 
 .result__video {
@@ -97,9 +97,35 @@ ol {
 }
 
 .content__list-container {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 30px;
   height: 298px;
   overflow-y: auto;
-} 
+}
+
+.content__list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.content__video-card {
+  display: flex;
+  align-items: flex-start;
+}
+
+.content__video-card-thumbnail {
+  min-width: 194px;
+  height: 103px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.content__video-card-description-container {
+  flex-grow: 1;
+}
 
 .content__details {
   display: flex;
