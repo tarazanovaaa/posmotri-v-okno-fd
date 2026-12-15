@@ -68,7 +68,7 @@ ol {
   align-items: flex-end;
   gap: 30px;
   width: 1140px;
-  margin: 133px 30px;
+  margin: 133px 0;
 }
 
 .result {
