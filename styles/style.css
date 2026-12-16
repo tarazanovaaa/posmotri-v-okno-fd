@@ -56,6 +56,7 @@ ol {
 }
 
 .button {
+  cursor: pointer;
   border: 1px solid #fff;
   color: #fff;
   font-family: 'Fira Sans Condensed', sans-serif;
@@ -152,6 +153,7 @@ ol {
   align-items: center;
   gap: 40px;
   width: fit-content;
+  cursor: pointer;
 }
 
 .search-form__textfield {
@@ -282,8 +284,34 @@ ol {
 }
 
 .content__card-link {
+  display: block;
+  cursor: pointer;
   color: #fff;
   text-decoration: none;
+}
+
+.content__card-link_current:not(:first-child) { /* first-child для того, чтобы при открытии не было фона у первой уже выбранной карточки */
+  background-color: #545050;
+}
+
+.content__card-link:active {
+  background-color: #545050;
+}
+
+.content__card-link:hover {
+  text-decoration: underline;
+}
+
+.content__card-link:focus {
+  outline: none;
+}
+
+.content__card-link:focus-visible {
+  outline: 1px solid #fff;
+}
+
+.content__list-item {
+  padding-inline: 3px;
 }
 
 .content__video-card-title {
