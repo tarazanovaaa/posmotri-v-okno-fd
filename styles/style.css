@@ -292,7 +292,7 @@ ol {
   text-decoration: none;
 }
 
-.content__card-link_current:not(:first-child) { /* first-child для того, чтобы при открытии не было фона у первой уже выбранной карточки */
+.content__card-link_current {
   background-color: #545050;
 }
 
