@@ -156,6 +156,7 @@ ol {
   gap: 5px;
   width: fit-content;
   cursor: pointer;
+  line-height: 100%; /* высота строки для текстового блока, чтобы при фокусе табом не чекбокс верхнее и нижнее расстояние стали однотипны */
 }
 
 .search-form__textfield {
