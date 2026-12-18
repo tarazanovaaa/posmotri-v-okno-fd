@@ -64,8 +64,9 @@ ol {
 }
 
 .button {
-  cursor: pointer;
+  min-height: 34px;
   border: 1px solid #fff;
+  cursor: pointer;
   color: #fff;
   font-family: 'Fira Sans Condensed', sans-serif;
   font-style: normal;
@@ -95,13 +96,11 @@ ol {
 
 .search-form__submit-button {
   width: 194px;
-  height: 34px;
   align-self: flex-end;
 }
 
 .more-button {
   width: 100%;
-  height: 34px;
 }
 
 .content {
@@ -184,13 +183,9 @@ ol {
   outline: none; /* для того, чтобы при навигации табом была видна только рамка на лейбле*/
 }
 
-.search-form__label:has(.search-form__textfield:focus-visible) {
+.search-form__label:has(:focus-visible) {
   outline: 1px solid #fff;
   outline-offset: 1px;
-}
-
-.search-form__label:has(.search-form__checkbox:focus-visible) {
-  outline: 1px solid #fff;
 }
 
 .search-form__pseudo-checkbox {
